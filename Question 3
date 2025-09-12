@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+
+public class Main {
+   public static void main(String[] args) {
+       Scanner scanner = new Scanner(System.in);
+       System.out.println("Input Grade Value:");
+       int Grade = scanner.nextInt();
+       if(Grade >= 80){
+           System.out.println("Excellent");
+       } else if (Grade >= 59 && Grade <= 79){
+           System.out.println("Pass");
+       } else if (Grade < 50){
+           System.out.println("Fail");
+       } else{
+           System.out.println("Non Applicable");
+       }
+   }
+}
