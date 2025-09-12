@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+
+public class Main {
+   public static void main(String[] args){
+       Scanner input = new Scanner(System.in);
+
+
+       System.out.print("Enter your age: ");
+       int age = input.nextInt();
+
+
+       System.out.print("Do you have parental consent? (true/false): ");
+       boolean parentalConsent = input.nextBoolean();
+
+
+       if (age >= 18) {
+           System.out.println("You are allowed to watch a PG-18 movie.");
+       } else if ((age == 16 || age == 17) && parentalConsent) {
+           System.out.println("You are allowed to watch a PG-18 movie with parental consent.");
+       } else {
+           System.out.println("You are NOT allowed to watch a PG-18 movie.");
+       }
+   }
+}
