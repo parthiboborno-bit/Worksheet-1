@@ -1,0 +1,17 @@
+import java.util.Scanner;
+
+
+public class Main {
+   public static void main(String[] args) {
+       System.out.println("Please enter your age:");
+
+
+       Scanner in = new Scanner(System.in);
+       int Age = in.nextInt();
+       if (Age >= 18){
+           System.out.println("You are an adult.");
+       } else{
+           System.out.println("You are not an adult");
+       }
+   }
+}
